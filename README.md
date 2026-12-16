@@ -389,12 +389,19 @@ The Power BI report contains four tabs: Home, Overview, Supplier Performance, an
 
 ### Home
 
+<img width="1307" height="736" alt="image" src="https://github.com/user-attachments/assets/7829a363-cc5f-40b2-a6ee-ee4d636a195e" />
+
+
 **Purpose:** Main landing page for the report.
 
 - Contains navigation buttons to move between report pages.
 - Provides access to the analytical pages.
+  
 
 ### Page 1 – Overview
+
+<img width="1325" height="737" alt="image" src="https://github.com/user-attachments/assets/35975e19-ee6e-44a1-8d9e-336e6d594f78" />
+
 
 **Purpose:** Executive view of procurement spend, purchase orders, delivery health, quality, supplier risk, and delay drivers.
 
@@ -436,6 +443,9 @@ Slicers:
 
 ### Page 2 – Supplier Performance
 
+<img width="1323" height="732" alt="image" src="https://github.com/user-attachments/assets/42bc7428-7af4-4433-b08c-145a7dbd31e3" />
+
+
 **Purpose:** Supplier and procurement deep-dive focused on pricing control, supplier performance, and quality.
 
 #### KPI cards
@@ -466,6 +476,9 @@ Slicers:
 **Business use:** Use this page to compare suppliers beyond price alone. Review spend together with lead time, OTD, quality, rating, and risk.
 
 ### Page 3 – Logistics Performance
+
+<img width="1325" height="737" alt="image" src="https://github.com/user-attachments/assets/c4e946d5-07f1-4764-ba31-1a9833ca398a" />
+
 
 **Purpose:** Logistics and delivery deep-dive focused on freight cost, carrier SLA, transit time, and delivery trends.
 
